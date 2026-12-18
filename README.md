@@ -1,7 +1,5 @@
-# BoardWatch
+# BoardWatch (moved)
 
-Public pages for the BoardWatch High Court display board trackers (Bombay HC and Delhi HC): install pages and guides, served at https://virenvtapkir-lgtm.github.io/boardwatch/.
+BoardWatch now lives at https://board-watch.github.io/ (repository Board-WATCH/board-watch.github.io). The pages here only redirect there, path for path, so old links keep working.
 
 The tracker scripts themselves load from the court-board-trackers repository, so existing bookmarks keep working.
-
-© 2026 Adv. Virendrasinh V. Tapkir. All rights reserved. Not an official court tool.
